@@ -1,0 +1,17 @@
+{
+  "number": 292,
+  "name": "gcp-batch-planner",
+  "title": "GCP Batch Planner",
+  "niche": "cloud batch report transformation",
+  "target_user": "data engineers",
+  "primary_skill": "GCP pipeline design",
+  "secondary_skills": "Planner, validation, documentation, privacy-aware sample data",
+  "stack": "devops",
+  "kind": "devops",
+  "workflow": "create a constrained plan from user goals and available resources for cloud batch report transformation.",
+  "input_data": "goals and constraints",
+  "expected_output": "ordered plan with rationale",
+  "uniqueness": "Domain gcp-batch addresses cloud batch report transformation; workflow planner uses a different input and output from every other domain-workflow pair.",
+  "domain_index": 30,
+  "workflow_index": 2
+}
